@@ -1,0 +1,2 @@
+[OUTPUT] 2025-11-07T17:53:29.850721 Running DLIO [Training] with 1 process(es)
+[WARNING] The amount of dataset is smaller than the host memory; data might be cached after the first epoch. Increase the size of dataset to eliminate the caching effect!!!

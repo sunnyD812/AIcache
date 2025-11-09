@@ -1,0 +1,27 @@
+# CosmoFlow 小规模测试配置
+model: cosmoflow
+framework: pytorch
+
+dataset:
+  data_folder: /data/dzl/juicefs/jfs/workloads/cosmoflow
+  num_files_train: 400
+  format: tfrecord
+  record_length: 262144
+
+reader:
+  data_loader: pytorch
+  read_threads: 2
+  prefetch_size: 0        # 设置为 0 禁用预取
+  batch_size: 16
+
+train:
+  epochs: 2
+  computation_time: 0.005
+
+workflow:
+  generate_data: false
+  train: true
+  checkpoint: false
+
+profiling:
+  profiler: none

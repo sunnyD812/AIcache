@@ -1,0 +1,28 @@
+[OUTPUT] 2025-11-06T23:41:08.089943 Running DLIO [Training] with 1 process(es)
+[WARNING] The amount of dataset is smaller than the host memory; data might be cached after the first epoch. Increase the size of dataset to eliminate the caching effect!!!
+[OUTPUT] 2025-11-06T23:41:08.122370 Max steps per epoch: 375 = 100 * 30 / 8 / 1 (samples per file * num files / batch size / comm size)
+[OUTPUT] 2025-11-06T23:41:09.967960 Starting epoch 1: 375 steps expected
+[OUTPUT] 2025-11-06T23:41:09.968518 Starting block 1
+[OUTPUT] 2025-11-06T23:41:14.197523 Ending block 1 - 375 steps completed in 4.23 s
+[OUTPUT] 2025-11-06T23:41:14.203128 Epoch 1 - Block 1 [Training] Accelerator Utilization [AU] (%): 92.1286
+[OUTPUT] 2025-11-06T23:41:14.203219 Epoch 1 - Block 1 [Training] Throughput (samples/second): 719.6995
+[OUTPUT] 2025-11-06T23:41:14.203283 Epoch 1 - Block 1 [Training] Computation time per step (second): 0.0102+/-0.0010 (set value: {'mean': 0.01})
+[OUTPUT] 2025-11-06T23:41:14.209566 Ending epoch 1 - 375 steps completed in 4.24 s
+[OUTPUT] 2025-11-06T23:41:14.228755 Starting epoch 2: 375 steps expected
+[OUTPUT] 2025-11-06T23:41:14.229046 Starting block 1
+[OUTPUT] 2025-11-06T23:41:18.431814 Ending block 1 - 375 steps completed in 4.20 s
+[OUTPUT] 2025-11-06T23:41:18.435027 Epoch 2 - Block 1 [Training] Accelerator Utilization [AU] (%): 92.6400
+[OUTPUT] 2025-11-06T23:41:18.435120 Epoch 2 - Block 1 [Training] Throughput (samples/second): 717.5805
+[OUTPUT] 2025-11-06T23:41:18.435197 Epoch 2 - Block 1 [Training] Computation time per step (second): 0.0103+/-0.0014 (set value: {'mean': 0.01})
+[OUTPUT] 2025-11-06T23:41:18.440088 Ending epoch 2 - 375 steps completed in 4.21 s
+[OUTPUT] 2025-11-06T23:41:18.463865 Saved outputs in /home/dzl/juicefs/juicefs-test/outputs/2025-11-06/23-41-07
+[OUTPUT] Averaged metric over all steps/epochs
+[METRIC] ==========================================================
+[METRIC] Number of Simulated Accelerators: 1 
+[METRIC] Training Accelerator Utilization [AU] (%): 92.3843 (0.2557)
+[METRIC] Training Throughput (samples/second): 718.6400 (1.0595)
+[METRIC] Training I/O Throughput (MB/second): 44.9150 (0.0662)
+[METRIC] train_au_meet_expectation: success
+[METRIC] ==========================================================
+
+[OUTPUT] 2025-11-06T23:41:18.472405 outputs saved in RANKID_output.json

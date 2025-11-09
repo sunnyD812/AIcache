@@ -1,0 +1,10 @@
+- ++model=resnet50
+- ++framework=pytorch
+- ++workflow.generate_data=false
+- ++workflow.train=true
+- ++dataset.data_folder=/workloads/resnet50/train
+- ++dataset.num_files_train=30
+- ++dataset.format=tfrecord
+- ++reader.read_threads=2
+- ++reader.batch_size=8
+- ++train.epochs=1

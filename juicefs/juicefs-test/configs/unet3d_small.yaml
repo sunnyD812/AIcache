@@ -1,0 +1,27 @@
+# UNet3D 小规模测试配置
+model: unet3d
+framework: pytorch
+
+dataset:
+  data_folder: /data/dzl/juicefs/jfs/workloads/unet3d
+  num_files_train: 3
+  format: npz
+  record_length: 2097152
+
+reader:
+  data_loader: pytorch
+  read_threads: 2
+  prefetch_size: 0        # 设置为 0 禁用预取
+  batch_size: 1
+
+train:
+  epochs: 2
+  computation_time: 0.02
+
+workflow:
+  generate_data: false
+  train: true
+  checkpoint: false
+
+profiling:
+  profiler: none

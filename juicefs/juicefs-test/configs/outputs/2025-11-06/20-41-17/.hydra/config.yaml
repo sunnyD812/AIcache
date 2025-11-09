@@ -1,0 +1,23 @@
+workload:
+  model: resnet50
+  framework: pytorch
+  dataset:
+    data_folder: /data/dzl/juicefs/jfs/workloads/resnet50
+    num_files_train: 30
+    num_samples_per_file: 100
+    format: tfrecord
+    record_length: 150528
+  reader:
+    data_loader: pytorch
+    read_threads: 2
+    prefetch_size: 0
+    batch_size: 8
+  train:
+    epochs: 2
+    computation_time: 0.01
+  workflow:
+    generate_data: false
+    train: true
+    checkpoint: false
+  profiling:
+    profiler: none

@@ -1,0 +1,4 @@
+[OUTPUT] 2025-11-06T23:50:04.573201 Running DLIO [Training] with 1 process(es)
+[WARNING] The amount of dataset is smaller than the host memory; data might be cached after the first epoch. Increase the size of dataset to eliminate the caching effect!!!
+[OUTPUT] 2025-11-06T23:50:04.608569 Max steps per epoch: 375 = 100 * 30 / 8 / 1 (samples per file * num files / batch size / comm size)
+[WARNING] 2025-11-06T23:50:04.622636 `read_threads` is set to be 0 for tf.data loader. We change it to 1
